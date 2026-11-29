@@ -1,0 +1,2 @@
+detector,tracker,IDF1,MOTA,id_switches
+pretrained (COCO remap),bytetrack,0.148,0.067,3.0

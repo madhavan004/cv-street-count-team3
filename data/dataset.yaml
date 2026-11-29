@@ -1,0 +1,7 @@
+path: C:\EPITA\Computer vision\cv-street-count\data\dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: bike
+  1: scooter

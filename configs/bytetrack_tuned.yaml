@@ -1,0 +1,8 @@
+# Starting point - TUNE these on your annotated 30-60 s and justify each change at the defense.
+tracker_type: bytetrack
+track_high_thresh: 0.25   # detections above this start/extend tracks (1st association)
+track_low_thresh: 0.10    # low-score boxes used in the 2nd association (ByteTrack's idea)
+new_track_thresh: 0.30    # score needed to create a new track
+track_buffer: 30          # frames a lost track is kept alive (~1 s at 30 fps)
+match_thresh: 0.8         # association cost threshold (1 - IoU), higher = more permissive
+fuse_score: True

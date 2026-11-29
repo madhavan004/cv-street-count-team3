@@ -1,0 +1,1 @@
+{"pred": {"bike_dir1": 0, "bike_dir2": 0, "scooter_dir1": 0, "scooter_dir2": 0}, "pred_pretrained": {"bike_dir1": 0, "bike_dir2": 0, "scooter_dir1": 2, "scooter_dir2": 1}, "truth": {"bike_dir1": 1, "bike_dir2": 0, "scooter_dir1": 2, "scooter_dir2": 4}}

@@ -1,0 +1,8 @@
+{
+  "name": "fine-tuned, new 2-class head",
+  "weights": "C:\\EPITA\\Computer vision\\cv-street-count\\outputs\\runs\\ft_yolo11n\\weights\\best.pt",
+  "class_map": {
+    "0": "bike",
+    "1": "scooter"
+  }
+}

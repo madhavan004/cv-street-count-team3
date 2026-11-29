@@ -1,0 +1,4 @@
+,bike_dir1,bike_dir2,scooter_dir1,scooter_dir2,abs_err_total,rel_err_%,net_total_err,time_s,cost_usd
+"YOLO fine-tuned, new 2-class head (chosen on val) + ByteTrack",6.0,7.0,-5.0,-1.0,19.0,316.6666666666667,7.0,490.62006187438965,0.0
+YOLO pretrained (COCO remap) + ByteTrack (reference),1.0,0.0,-4.0,-1.0,6.0,100.0,-4.0,488.98684191703796,0.0
+Multimodal LLM,1.0,0.0,-5.0,-1.0,7.0,116.66666666666667,-5.0,749.7043678760529,0.0

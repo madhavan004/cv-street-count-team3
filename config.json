@@ -1,0 +1,37 @@
+{
+  "video_main": "videos/IMG_1383.MOV",
+  "video_hard": "videos/hard.mp4",
+  "line_a": [
+    1250,
+    400
+  ],
+  "line_b": [
+    1250,
+    1000
+  ],
+  "line_hard_a": [
+    512,
+    120
+  ],
+  "line_hard_b": [
+    512,
+    450
+  ],
+  "dir_names": [
+    "dir1_left_to_right",
+    "dir2_right_to_left"
+  ],
+  "truth_main": {
+    "bike_dir1": 0,
+    "bike_dir2": 0,
+    "scooter_dir1": 5,
+    "scooter_dir2": 1
+  },
+  "truth_hard": {
+    "bike_dir1": 1,
+    "bike_dir2": 0,
+    "scooter_dir1": 2,
+    "scooter_dir2": 4
+  },
+  "clip_minutes": 3.15
+}

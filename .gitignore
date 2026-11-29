@@ -1,0 +1,15 @@
+videos/
+*.MOV
+*.mp4
+data/dataset/images/
+data/dataset_coco_ids/
+data/prelabels/
+outputs/runs/
+outputs/event_frames*/
+outputs/failure_frames*/
+notebooks/runs/
+yolo11n.pt
+*.cache
+__pycache__/
+.ipynb_checkpoints/
+.env

@@ -1,0 +1,14 @@
+numpy>=1.26
+opencv-python>=4.9
+pandas>=2.0
+matplotlib>=3.8
+ultralytics>=8.3
+torch>=2.2
+torchvision>=0.17
+motmetrics>=1.4
+lap>=0.4
+scikit-learn>=1.4
+easyocr>=1.7          # optional: only if the question needs OCR
+anthropic>=0.40       # multimodal LLM baseline (swap for google-genai / openai if you prefer)
+nbformat>=5.9
+jupyter

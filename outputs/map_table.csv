@@ -1,0 +1,4 @@
+model,val AP50 bike,val AP50 scooter,val mAP50,test AP50 scooter,test AP50-95 scooter
+pretrained (COCO remap),0.362,0.0,0.181,0.29,0.076
+"fine-tuned, new 2-class head",0.434,0.001,0.217,0.001,0.0
+"fine-tuned, COCO head kept, backbone frozen",0.161,0.001,0.081,0.138,0.045
